@@ -1,16 +1,30 @@
-## Hi there 👋
+# Sup, I'm PaulaSaffron 🍵
 
-<!--
-**PaulaSaffron/PaulaSaffron** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical writer. Open source believer.
 
-Here are some ideas to get you started:
+> Yo! I'm a CS student who enjoys films. Mostly JavaScript & React. 🔧
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech I use
+
+- HTML & CSS
+- Perl
+- TypeScript, React & Node.js
+- TypeScript
+- Python & Flask
+
+### When I'm not coding
+
+- Loves robotics
+- Trying to keep the plants alive
+
+### A few things about me
+
+- 🗣️ Native Norwegian, fluent Malay
+- 🔭 Currently building a home lab setup
+- 🌱 Learning Greek and French
+
+### Languages
+
+- Conversational Finnish
+
+_Cheers!_
